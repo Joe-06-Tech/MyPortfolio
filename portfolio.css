@@ -1,0 +1,322 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.mother{
+    padding: 0px 200px;
+}
+
+.nav1{
+    display: flex;
+    background-color: black;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+
+}
+
+.nav1 ul li{
+    display: inline-block;
+    list-style: none;
+}
+
+.nav1 ul li a{
+    text-decoration: none;
+    color: white;
+    padding-right: 30px;
+}
+
+.nav1 ul li a:hover{
+    background-color: white;
+    color: red;
+    border: 1px solid white;
+    border-style: dotted;
+    border-radius: 5px;
+}
+
+.nav1 img{
+    width: 100px;
+}
+
+.head{
+    padding: 20px 20px;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+}
+
+.one{
+    margin-top: 90px;
+}
+.one p{
+    color: red;
+}
+
+.one h1{
+    color: #fff;
+}
+
+.one h1:hover{
+    text-decoration: underline blue 2px;
+}
+
+.one span{
+    color: #fff;
+    font-size: small;
+}
+
+.head img{
+    width: 250px;
+}
+
+.head img:hover{
+    border: 5px solid red;
+}
+
+.one button{
+    background-color: red;
+    margin-top: 30px;
+    border: 1px solid;
+    border-color: #fff;
+    padding: 5px 20px;
+    border-radius: 4px;
+}
+
+.one button:hover{
+    background-color: white;
+}
+
+.one button a{
+    text-decoration: none;
+    color: white;
+}
+
+.one button a:hover{
+    color: red;
+}
+
+.second{
+    background-color: #151515;
+    padding: 20px 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 150px;
+}
+
+
+.two img{
+    width: 250px;
+}
+
+.two img:hover{
+    border: 5px solid green;
+}
+
+.twoII {
+    color: #fff;
+    padding-top: 30px;
+    margin-bottom: 20px;
+}
+.twoII h1:hover{
+    color: red;
+}
+
+.twoII h1{
+    padding-top: 30px;
+}
+
+.twoII span{
+    padding-top: 90px;
+}
+
+.skills{
+    padding-right: 50px;
+    padding-left: 70px;
+    padding-top: 30px;
+}
+
+.skills button{
+    background-color:aliceblue;
+    padding: 5px 10px;
+    margin-bottom: 30px;
+    border: none;
+}
+
+
+.twoII button a{
+    padding: 20px 20px;
+}
+
+.only{
+    background-color: red;
+    padding: 10px 10px;
+    border-radius: 20px;
+    border: none;
+}
+
+.only a{
+    color: white;
+    text-decoration: none;
+}
+
+.third{
+    background-color: #101010;
+    color: #fff;
+    padding: 20px 30px;
+}
+
+.Services{
+    margin-bottom:30px;
+}
+
+.firstcards{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+
+.secondcards{
+display: flex;
+justify-content: space-evenly;
+gap: 40px;
+margin-bottom: 20px;
+}
+
+.card1{
+    background-color:#202020;
+    padding: 10px 10px;
+    border-radius: 20px;
+    border: 2px solid red;
+}
+.card1:hover{
+    border: 2px solid green;
+}
+.card1 h3{
+    padding-bottom: 20px;
+    
+}
+
+.card2{
+    background-color:#202020;
+    padding: 10px 10px;
+    border-radius: 20px;
+    border: 2px solid red;
+}
+
+.card2:hover{
+    border: 2px solid blue;
+}
+.card2 h3{
+    padding-bottom: 20px;
+}
+
+.card3{
+    background-color:#202020;
+    padding: 10px 10px;
+    border-radius: 20px;
+    border: 2px solid red;
+}
+.card3:hover{
+    border: 2px solid green;
+}
+.card3 h3{
+    padding-bottom: 20px;
+}
+
+.card4{
+    background-color:#202020;
+    padding: 10px 10px;
+    border-radius: 20px;
+    border: 2px solid red;
+}
+.card4:hover{
+    border: 2px solid blue;
+}
+.card4 h3{
+    padding-bottom: 20px;
+}
+
+.card5{
+    background-color:#202020;
+    padding: 10px 10px;
+    border-radius: 20px;
+    border: 2px solid red;
+}
+.card5:hover{
+    border: 2px solid green;
+}
+.card5 h3{
+    padding-bottom: 20px;
+}
+
+.card6{
+    background-color:#202020;
+    padding: 10px 10px;
+    border-radius: 20px;
+    border: 2px solid red;
+}
+.card6:hover{
+    border: 2px solid blue;
+}
+.card6 h3{
+    padding-bottom: 20px;
+}
+
+.fourth{
+    background-color: black;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 20px;
+    align-items: center;
+}
+
+.fourth button{
+    background-color: red;
+    padding: 10px 20px;
+    border: 2px solid black;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.fourth button:hover{
+    background-color: white;
+}
+
+.fourth button a{
+    color: #fff;
+    text-decoration: none;
+}
+.fourth button a:hover{
+    color: red;
+}
+.foot{
+    background-color: #202020;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+
+
+.foot img{
+    width: 30px;
+}
+
+.socials{
+    display: inline-block;
+    padding-right: 40px;
+}
+
+.socials a img{
+    width: 20px;
+}
+
+.socials a img:hover{
+    background-color: red;
+}
